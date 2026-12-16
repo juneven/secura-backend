@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+
+# Raw and processed evaluation datasets
+datasets/raw/
+datasets/processed/
+
+# Generated evaluation reports
+reports/
+
+# Python cache
+__pycache__/
+*.pyc
+
+.env
+.env.*
+!.env.example

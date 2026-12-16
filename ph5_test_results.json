@@ -1,0 +1,278 @@
+{
+    "model": "xynaxdev/ph5-url-distilbert",
+    "total_urls": 24,
+    "prediction_summary": {
+        "benign": 7,
+        "phishing": 16,
+        "malware": 1
+    },
+    "average_inference_time_ms": 25.73,
+    "official_domain_samples": 10,
+    "potential_false_positives": 6,
+    "results": [
+        {
+            "url": "https://www.google.com",
+            "prediction": "benign",
+            "confidence": 0.8502818942070007,
+            "scores": {
+                "benign": 0.8502818942070007,
+                "phishing": 0.1428828239440918,
+                "malware": 0.006835321430116892
+            },
+            "inference_time_ms": 76.1
+        },
+        {
+            "url": "https://github.com",
+            "prediction": "benign",
+            "confidence": 0.9979569911956787,
+            "scores": {
+                "benign": 0.9979569911956787,
+                "phishing": 0.0012855122331529856,
+                "malware": 0.0007574052433483303
+            },
+            "inference_time_ms": 21.67
+        },
+        {
+            "url": "https://www.wikipedia.org",
+            "prediction": "benign",
+            "confidence": 0.9589001536369324,
+            "scores": {
+                "benign": 0.9589001536369324,
+                "phishing": 0.03782759606838226,
+                "malware": 0.0032722619362175465
+            },
+            "inference_time_ms": 22.75
+        },
+        {
+            "url": "https://www.bca.co.id",
+            "prediction": "phishing",
+            "confidence": 0.7038558721542358,
+            "scores": {
+                "benign": 0.2848891317844391,
+                "phishing": 0.7038558721542358,
+                "malware": 0.011254982091486454
+            },
+            "inference_time_ms": 88.31
+        },
+        {
+            "url": "https://www.tokopedia.com",
+            "prediction": "phishing",
+            "confidence": 0.9934954643249512,
+            "scores": {
+                "benign": 0.0014893222833052278,
+                "phishing": 0.9934954643249512,
+                "malware": 0.005015213508158922
+            },
+            "inference_time_ms": 19.29
+        },
+        {
+            "url": "https://www.bankmandiri.co.id",
+            "prediction": "phishing",
+            "confidence": 0.9862527251243591,
+            "scores": {
+                "benign": 0.006112579256296158,
+                "phishing": 0.9862527251243591,
+                "malware": 0.007634690031409264
+            },
+            "inference_time_ms": 27.65
+        },
+        {
+            "url": "https://www.bri.co.id",
+            "prediction": "benign",
+            "confidence": 0.865940511226654,
+            "scores": {
+                "benign": 0.865940511226654,
+                "phishing": 0.1284381002187729,
+                "malware": 0.005621368996798992
+            },
+            "inference_time_ms": 24.66
+        },
+        {
+            "url": "https://www.komdigi.go.id",
+            "prediction": "phishing",
+            "confidence": 0.9706907868385315,
+            "scores": {
+                "benign": 0.021449893712997437,
+                "phishing": 0.9706907868385315,
+                "malware": 0.00785925891250372
+            },
+            "inference_time_ms": 19.29
+        },
+        {
+            "url": "https://www.microsoft.com",
+            "prediction": "phishing",
+            "confidence": 0.8863725066184998,
+            "scores": {
+                "benign": 0.1017637774348259,
+                "phishing": 0.8863725066184998,
+                "malware": 0.01186372246593237
+            },
+            "inference_time_ms": 21.04
+        },
+        {
+            "url": "https://www.apple.com",
+            "prediction": "phishing",
+            "confidence": 0.9815056920051575,
+            "scores": {
+                "benign": 0.010397518053650856,
+                "phishing": 0.9815056920051575,
+                "malware": 0.00809687003493309
+            },
+            "inference_time_ms": 23.95
+        },
+        {
+            "url": "http://www.google.com",
+            "prediction": "phishing",
+            "confidence": 0.9929656982421875,
+            "scores": {
+                "benign": 0.0010445778025314212,
+                "phishing": 0.9929656982421875,
+                "malware": 0.005989677272737026
+            },
+            "inference_time_ms": 17.69
+        },
+        {
+            "url": "www.google.com",
+            "prediction": "phishing",
+            "confidence": 0.9919014573097229,
+            "scores": {
+                "benign": 0.0011450632009655237,
+                "phishing": 0.9919014573097229,
+                "malware": 0.0069534434005618095
+            },
+            "inference_time_ms": 26.47
+        },
+        {
+            "url": "google.com",
+            "prediction": "benign",
+            "confidence": 0.9714387655258179,
+            "scores": {
+                "benign": 0.9714387655258179,
+                "phishing": 0.021603664383292198,
+                "malware": 0.006957551930099726
+            },
+            "inference_time_ms": 15.36
+        },
+        {
+            "url": "github.com",
+            "prediction": "benign",
+            "confidence": 0.898956298828125,
+            "scores": {
+                "benign": 0.898956298828125,
+                "phishing": 0.08609499037265778,
+                "malware": 0.014948728494346142
+            },
+            "inference_time_ms": 24.38
+        },
+        {
+            "url": "www.bca.co.id",
+            "prediction": "phishing",
+            "confidence": 0.9907887578010559,
+            "scores": {
+                "benign": 0.0016157584032043815,
+                "phishing": 0.9907887578010559,
+                "malware": 0.0075954776257276535
+            },
+            "inference_time_ms": 20.69
+        },
+        {
+            "url": "bca.co.id",
+            "prediction": "benign",
+            "confidence": 0.9621288180351257,
+            "scores": {
+                "benign": 0.9621288180351257,
+                "phishing": 0.02911859191954136,
+                "malware": 0.008752632886171341
+            },
+            "inference_time_ms": 15.73
+        },
+        {
+            "url": "http://example.com",
+            "prediction": "phishing",
+            "confidence": 0.9811721444129944,
+            "scores": {
+                "benign": 0.006339437328279018,
+                "phishing": 0.9811721444129944,
+                "malware": 0.012488297186791897
+            },
+            "inference_time_ms": 20.35
+        },
+        {
+            "url": "https://example.com/claim",
+            "prediction": "phishing",
+            "confidence": 0.9964949488639832,
+            "scores": {
+                "benign": 0.0005338348564691842,
+                "phishing": 0.9964949488639832,
+                "malware": 0.00297120725736022
+            },
+            "inference_time_ms": 20.23
+        },
+        {
+            "url": "example.com/claim",
+            "prediction": "phishing",
+            "confidence": 0.9700658917427063,
+            "scores": {
+                "benign": 0.0008936558151617646,
+                "phishing": 0.9700658917427063,
+                "malware": 0.029040440917015076
+            },
+            "inference_time_ms": 12.37
+        },
+        {
+            "url": "https://login-verification.example.com",
+            "prediction": "phishing",
+            "confidence": 0.8911128044128418,
+            "scores": {
+                "benign": 0.09657019376754761,
+                "phishing": 0.8911128044128418,
+                "malware": 0.01231700275093317
+            },
+            "inference_time_ms": 21.97
+        },
+        {
+            "url": "https://claim-hadiah.example.com",
+            "prediction": "phishing",
+            "confidence": 0.9057395458221436,
+            "scores": {
+                "benign": 0.07590152323246002,
+                "phishing": 0.9057395458221436,
+                "malware": 0.018359050154685974
+            },
+            "inference_time_ms": 14.06
+        },
+        {
+            "url": "https://download.example.com/update.apk",
+            "prediction": "malware",
+            "confidence": 0.9987911581993103,
+            "scores": {
+                "benign": 8.405660628341138e-05,
+                "phishing": 0.0011248290538787842,
+                "malware": 0.9987911581993103
+            },
+            "inference_time_ms": 20.64
+        },
+        {
+            "url": "wikiobits.com/Obits/TonyProudfoot",
+            "prediction": "phishing",
+            "confidence": 0.9863495230674744,
+            "scores": {
+                "benign": 0.0002571703225839883,
+                "phishing": 0.9863495230674744,
+                "malware": 0.01339329220354557
+            },
+            "inference_time_ms": 22.17
+        },
+        {
+            "url": "https://secure-login.appleid-support.com/auth",
+            "prediction": "phishing",
+            "confidence": 0.9744203090667725,
+            "scores": {
+                "benign": 0.0002109964843839407,
+                "phishing": 0.9744203090667725,
+                "malware": 0.025368783622980118
+            },
+            "inference_time_ms": 20.82
+        }
+    ]
+}

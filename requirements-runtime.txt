@@ -1,0 +1,13 @@
+# Pinned versions from the original Secura environment.
+fastapi==0.162.5
+uvicorn==0.54.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+joblib==1.6.0
+tldextract==5.4.0
+requests==2.34.2
+protobuf==7.36.2
+idna==3.20
